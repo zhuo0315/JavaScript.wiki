@@ -1,1 +1,28 @@
-#进行中
+this 是 JavaScript 的一个关键字，是函数运行时自动生成的内部对象，只能在函数内部使用。
+
+在了解箭头函数的 this 的用法之前，我们先来了解一下传统函数的 this 的使用，一般有如下4种用法：
+
+1. 在一般函数中调用 this 代表全局对象。
+
+```
+function test(){
+ this.x = 1;
+ console.log(x);
+}
+test(); // 1 
+```
+
+换种写法来验证上述写法：
+
+```
+var x = 1;
+function test(){
+  console.log(x);
+}
+test(); // 1 
+```
+2. 作为对象方法的调用，代表上级对象。
+
+3. 作为构造函数调用，代码 new 出的对象。
+
+4. 使用 call,apply,bind 绑定的,this指的是绑定的对象。
