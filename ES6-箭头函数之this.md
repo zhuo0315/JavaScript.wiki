@@ -43,5 +43,13 @@ anotherObj.test(); //2
 
 ```
 3. 作为构造函数调用，代码 new 出的对象。
+```
+var x = 2;
+function test(){
+ this.x = 1;
+}
+var obj = new test();
+console.log(obj.x); // 1
+```
 
 4. 使用 call,apply,bind 绑定的,this指的是绑定的对象。
