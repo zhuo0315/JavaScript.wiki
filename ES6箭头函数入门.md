@@ -11,11 +11,8 @@ ES6 的新增了一种函数：Arrow Function(箭头函数)。
 
 举个例子：
 
-`
-function fun(){
-
-   return ("Hello World!")
-
+`function fun(){
+return ("Hello World!")
 }
 ` 
 
