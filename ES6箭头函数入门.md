@@ -29,9 +29,7 @@ return ("Hello World!")
 2. 当函数只有一个参数时，括号可以省略，如下面例子所示：
 
   ` function fun(x){
-
    return x + x;
-
   }`
 
 等价于：`x => x + x;`
@@ -39,9 +37,7 @@ return ("Hello World!")
 3. 当函数有多个参数时，用一对括号括起来：
 
  `function fun(a,b){
-
    return a+b;
-
  }`
 
 等价于：`(a,b) => a + b`
@@ -62,9 +58,7 @@ return ("Hello World!")
 
    }
 
-   return sum;
-
- }`
+   return sum;}`
 
   上面的函数实现：返回传入数组的所有元素的总和。
 
