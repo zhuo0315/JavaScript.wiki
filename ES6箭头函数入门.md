@@ -50,17 +50,17 @@ return ("Hello World!")
 
 `(a) =>{`
 
-` var sum = 0;`
+   ` var sum = 0;`
 
-` for(var i  = 0 , l = a.length; i < l; i++){`
+   ` for(var i  = 0 , l = a.length; i < l; i++){`
 
-     sum += a[i];
+        sum += a[i];
 
- ` }`
+    ` }`
 
-` return sum;`
+   ` return sum;`
 
- `}`
+`}`
 
   上面的函数实现：返回传入数组的所有元素的总和。
 
