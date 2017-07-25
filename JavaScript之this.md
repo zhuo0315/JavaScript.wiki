@@ -44,7 +44,7 @@ anotherObj.test(); //2
 ```
 3. 作为构造函数调用，代码 new 出的对象。
 ```
-var x = 2;
+var x = 0;
 function test(){
  this.x = 1;
 }
@@ -53,3 +53,13 @@ console.log(obj.x); // 1
 ```
 
 4. 使用 call,apply,bind 绑定的,this指的是绑定的对象。
+```
+var x = 0;
+function test(){
+  console.log(this.x);
+}
+var obj = { x : 1, fun :test};
+obj.fun.apply(); //0
+obj.fun.apply(obj); //1
+```
+这里我们以 apply 为例子，apply 是函数对象的一个方法，它的作用是改变函数的调用对象，传入的第一个参数就是改变后调用这个函数的对象，当传入参数为空时，指的就是 window 。
