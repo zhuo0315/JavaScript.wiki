@@ -54,7 +54,7 @@ return ("Hello World!")
 
 ` for(var i  = 0 , l = a.length; i < l; i++){`
 
-     `sum += a[i]`
+     `sum += a[i];`
 
  ` }`
 
