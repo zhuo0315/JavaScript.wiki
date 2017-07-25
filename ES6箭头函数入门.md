@@ -49,11 +49,17 @@ return ("Hello World!")
 2.当语句有多行时，要用 {} 将它们括起来，如：
 
 `(a) =>{`
+
 ` var sum = 0;`
+
 ` for(var i  = 0 , l = a.length; i < l; i++){`
+
      `sum += a[i]`
+
  ` }`
+
 ` return sum;`
+
  `}`
 
   上面的函数实现：返回传入数组的所有元素的总和。
