@@ -12,7 +12,9 @@ ES6 的新增了一种函数：Arrow Function(箭头函数)。
 举个例子：
 
 `function fun(){
+
    return ("Hello World!")
+
 }` 
 
 与 `var fun = () => "Hello World!"`等价。
@@ -28,7 +30,9 @@ ES6 的新增了一种函数：Arrow Function(箭头函数)。
 2. 当函数只有一个参数时，括号可以省略，如下面例子所示：
 
   ` function fun(x){
+
    return x + x;
+
   }`
 
 等价于：`x => x + x;`
@@ -36,7 +40,9 @@ ES6 的新增了一种函数：Arrow Function(箭头函数)。
 3. 当函数有多个参数时，用一对括号括起来：
 
  `function fun(a,b){
+
    return a+b;
+
  }`
 
 等价于：`(a,b) => a + b`
@@ -48,11 +54,17 @@ ES6 的新增了一种函数：Arrow Function(箭头函数)。
 2.当语句有多行时，要用 {} 将它们括起来，如：
 
  `(a) =>{
+
    var sum = 0;
+
    for(var i  = 0 , l = a.length; i < l; i++){
+
      sum += a[i]
+
    }
+
    return sum;
+
  }`
 
   上面的函数实现：返回传入数组的所有元素的总和。
