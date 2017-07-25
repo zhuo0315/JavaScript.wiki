@@ -23,8 +23,25 @@ test(); // 1
 ```
 2. 作为对象方法的调用，代表上级对象。
 
+```
+var obj = { x : 1, test : function(){
+     console.log(this.x);
+  }
+}
+obj.test(); //1
+```
+又比如，我们再举个例子：
+```
+var obj = { x : 1, test :function (){
+   console.log(this.x);
+  }
+}
+obj.test(); //1
+var anotherObj = { x : 2};
+anotherObj.test = obj.test;
+anotherObj.test(); //2
 
-
+```
 3. 作为构造函数调用，代码 new 出的对象。
 
 4. 使用 call,apply,bind 绑定的,this指的是绑定的对象。
