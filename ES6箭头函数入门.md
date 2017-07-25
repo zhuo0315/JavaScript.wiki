@@ -56,7 +56,7 @@ return ("Hello World!")
 
         sum += a[i];
 
-    ` }`
+` }`
 
    ` return sum;`
 
