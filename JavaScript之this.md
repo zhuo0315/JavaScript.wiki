@@ -63,3 +63,6 @@ obj.fun.apply(); //0
 obj.fun.apply(obj); //1
 ```
 这里我们以 apply 为例子，apply 是函数对象的一个方法，它的作用是改变函数的调用对象，传入的第一个参数就是改变后调用这个函数的对象，当传入参数为空时，指的就是 window 。
+
+
+一般情况下，如果没有找到直接调用者，则 this 指的是 window,在严格模式下（'use strict'）,没有直接调用者的函数中的 this 为 undefined。
