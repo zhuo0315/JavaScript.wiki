@@ -87,3 +87,39 @@ var f = fun.call({id: 1});
  f()().call({id: 4}); //  1
 ```
 上面代码之中，只有一个this，就是函数 fun 的this，所以后面三条语句都输出同样的结果。因为所有的内层函数都是箭头函数，都没有自己的this，它们的this其实都是最外层 fun 函数的 this 。
+
+2. 传统函数和箭头函数混杂嵌套
+```
+var obj = {
+    fun: function () {
+      var f = function () {
+        console.log(this);    // window, f调用时,没有宿主对象,默认是window
+        setTimeout(() => {
+          console.log(this); // window
+        })
+      };
+      f();
+    }
+  }
+  obj.fun();
+```
+结果都是 window,因为箭头函数在定义的时候它所处的环境相当于是 window,所以在箭头函数内部的 this 函数 指的是 window。
+
+如果是在严格模式下
+```
+ var obj = {
+    fun: function () {
+     'use strict';
+      var f = function () {
+        console.log(this);    // undefined
+        setTimeout(() => {
+          console.log(this); // undefined
+        })
+      };
+      f();
+    }
+  }
+  obj.fun();
+```
+结果都是undefined
+ 严格模式下,没有宿主调用的函数中的 this 是 undefined ，所以箭头函数中的也是 undefined。
