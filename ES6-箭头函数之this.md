@@ -5,9 +5,60 @@
 当函数在使用一个变量的时候，首先在本函数内部查找该变量，如果找不到则找其父级函数，最后直到 window,全局变量默认挂载在 window 下。
 
 
-**箭头函数中的 this 是在定义的函数的时候绑定的，而不是在执行函数的时候绑定的。**
+**箭头函数中的 this 是在定义的函数的时候绑定的，而不是在执行函数的时候绑定的。**  
+
+下面我们通过代码例子来了解 this 在箭头函数中的使用。
+
+```
+//传统函数
+function test (){
+   setTimeout(function(){
+        console.log(this.id);
+    },100);
+}
+var id = 1;
+test.call({id:2}); //1
+
+// 箭头函数
+function test(){
+        setTimeout(() => {
+            console.log(this.id);
+        },100);
+    }
+var id = 1;
+foo.call({id:2});//2
+``` 
+在上面的例子中， 第一段代码 setTimeout() 函数参数是传统函数， setTimeout() 中的 this 指向全局作用域，这时 this 指向的是 window 对象，因此结果输出为：1 ;
+
+第二段代码中，setTimeout 函数的参数是箭头函数，对于箭头函数来说，this 总是在定义的时候被绑定，指向函数定义生效时所在的对象 {id :2} ，所以在这里，输出的结果为 ：2。
+
+有一点需要特别注意 this 在箭头函数中是**固定**的，也就是被绑定好不会改变的。
+
+```
+var id = 0;
+function fun(){
+    var test = () => {
+        console.log(this.id);
+    }
+    return test;
+};
+var obj1 = {
+    id : 1,
+    fun : fun
+}
+var obj2 = {
+    id : 2,
+    fun : fun    
+}
+obj1.fun()();//1
+obj2.fun()();//2
+var temp = fun.call(obj1);
+temp.call(obj2);//1
+```
+
+this 总是在定义的时候被绑定，对于 obj1.fun()(); 函数 fun 中的 this 绑定到定义它的对象 obj1，相应的，obj2.fun()(); 中的 this 则绑定到对象 obj2 上。
+
+而这条语句 var temp = fun.call(obj1) 把 this 绑定到 obj1 上，且无法修改， 所以最后一条语句 call(obj2) 无效， 返回的是 obj1.id 的值：1。
 
 
-下面分几种情况来了解：
 
-1. 
