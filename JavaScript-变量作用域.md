@@ -37,7 +37,7 @@ function fun(){
    test = 3;
    console.log(golbal);  
 }
-fun();                 //输出：1
+fun();                  //输出：1
 //console.log(local);   //调用的话会出现脚本错误
 console.log(test);      //输出： 3
 ```
