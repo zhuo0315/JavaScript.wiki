@@ -48,8 +48,9 @@ function globalFunction(){
 //console.log(local);  //调用的话会出现脚本错误
 globalFunction();      //输出: "2 局部变量"
 
-
 ```
+
+JavaScript 采用词法作用域(lexical scoping)，也就是静态作用域。变量 (包括函数) 的作用域在定义的时候就决定了。
 
 
 
