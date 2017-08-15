@@ -16,16 +16,11 @@ JavaScript 的变量作用域指的是代码中变量的作用范围，也就是
 var global = 1;
 function globalFunction(){
    var local = 2;
-   function localFunction(){
-       console.log("啦啦啦");
-   }
-   localFunction();
    console.log(global,"在函数内调用全局变量"); 
 }
 console.log(global);   //输出: 1
 //console.log(local);  //调用的话会出现脚本错误
-globalFunction();      //输出: "啦啦啦"  以及 "1 在函数内调用全局变量"
-//localFunction();     //调用的话会出现脚本错误
+globalFunction();      //输出: "1 在函数内调用全局变量"
 ```
 
 2. 所有为定义直接赋值的变量拥有全局作用域。
@@ -43,9 +38,18 @@ console.log(test);      //输出： 3
 ```
 ### 2. 局部作用域 
 
+ 局部作用域一般只在固定的代码片段内可访问到，最常见的例如函数内部，也就是我们上面说的函数内的局部变量。
+
+```
+function globalFunction(){
+   var local = 2;
+   console.log(local,"局部变量");
+}
+//console.log(local);  //调用的话会出现脚本错误
+globalFunction();      //输出: "2 局部变量"
 
 
-
+```
 
 
 
