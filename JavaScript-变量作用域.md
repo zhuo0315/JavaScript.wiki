@@ -18,10 +18,11 @@ function globalFunction(){
        console.log("啦啦啦");
    }
    localFunction();
+   console.log(global,"在函数内调用全局变量"); //输出: 1 "在函数内调用全局变量"
 }
-console.log(global);   //输出1
+console.log(global);   //输出: 1
 //console.log(local);  //调用的话会出现脚本错误
-globalFunction();      //输出“啦啦啦”
+globalFunction();      //输出: “啦啦啦”
 //localFunction();     //调用的话会出现脚本错误
 ```
 
