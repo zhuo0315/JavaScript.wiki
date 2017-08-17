@@ -20,6 +20,6 @@ function fun(){
   console.log(x);
 }
 ```
-因此上面的代码输出结果分别为: undefined ,1
+因此上面的代码运行输出结果分别为: undefined ,1
 
 ### 2. 函数提升
