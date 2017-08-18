@@ -33,12 +33,12 @@ function fun(){
 ```
 function fun() {
     fun_1(); //  TypeError: fun_1 is not a function
-    fun_2();   //  输出：变量式
+    fun_2();   //  输出："声明式
     var fun_1 = function () { 
-        console.log("声明式");
+        console.log("变量式");
     }
     function fun_2() {
-        console.log("变量式");
+        console.log("声明式");
     }
 }
 fun();
@@ -51,12 +51,12 @@ function fun() {
    var fun_1;
    var fun_2;
    fun_2 = function () {
-      console.log("变量式");
+      console.log("声明式");
    }
    fun_1();   //  TypeError: fun_1 is not a function
-   fun_2();   //  输出：变量式
+   fun_2();   //  输出：声明式
    fun_1 = function () { 
-       console.log("声明式");
+       console.log("变量式");
    }   
 }
 fun();
