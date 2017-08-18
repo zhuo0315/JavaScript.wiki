@@ -25,3 +25,39 @@ function fun(){
 因此上面的代码运行输出结果分别为: undefined ,1
 
 ### 2. 函数提升
+
+1. 函数的声明方式主要由两种：声明式和变量式。
+
+声明式会自动将声明放在前面并且执行赋值过程。而变量式则是先将声明提升，然后到赋值处再执行赋值。
+
+```
+function fun() {
+    fun_1(); //  TypeError: fun_1 is not a function
+    fun_2();   //  输出：变量式
+    var fun_1 = function () { 
+        console.log("声明式");
+    }
+    function fun_2() {
+        console.log("变量式");
+    }
+}
+fun();
+```
+
+实际上被解释为：
+
+```
+function fun() {
+   var fun_1;
+   var fun_2;
+   fun_2 = function () {
+      console.log("变量式");
+   }
+   fun_1();   //  TypeError: fun_1 is not a function
+   fun_2();   //  输出：变量式
+   fun_1 = function () { 
+       console.log("声明式");
+   }   
+}
+fun();
+```
