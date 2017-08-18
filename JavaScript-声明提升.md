@@ -61,3 +61,31 @@ function fun() {
 }
 fun();
 ```
+
+2. 函数声明的提升优先级大于变量声明的提升
+
+比如下面这段代码：
+
+```
+foo();   
+var foo; //#
+console.log(foo);
+function foo(){
+    console.log(1);
+}
+```
+
+实际上被解释为：
+
+```
+var foo;
+foo = function(){
+   console.log(1);
+}
+foo();
+console.log(foo);
+```
+
+所以上面的代码输出为：1 和  function (){console.log(1);}
+
+至于 “#” 标注的 var foo  ，因为函数声明提升比变量声明提升优先级高，所以变量声明提升被忽略，直接是函数声明提升。
