@@ -68,7 +68,7 @@ fun();
 
 ```
 foo();   
-var foo; //**#**
+var foo; //#
 console.log(foo);
 function foo(){
     console.log(1);
