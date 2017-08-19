@@ -1,6 +1,6 @@
 下面介绍简单的小方法来进行判断
 
-**1. 判断 undefined   **
+**1. 判断 undefined **
 
 ```
   var temp = undefined;    
