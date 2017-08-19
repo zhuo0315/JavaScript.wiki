@@ -4,7 +4,7 @@
 
 ```
   var temp = undefined;    
-  if(typeof(temp) == "undefined") { } //返回true
+  if(typeof(temp) == "undefined") {} //返回true
 ```
 
 **2. 判断 null**
@@ -23,13 +23,13 @@
 
 * undefined判断的是变量的类型，而null 和 NAN 两个判断是变量的值。
 
-undefined可以用来表示以下的状况：
+  undefined可以用来表示以下的状况：
 
-  1. 表示一个未声明的变量
+    1. 表示一个未声明的变量
 
-  2. 已声明但没有赋值的变量
+    2. 已声明但没有赋值的变量
 
-  3. 一个并不存在的对象属性
+    3. 一个并不存在的对象属性
 
 * null 是一种特殊的object ,表示无值。
 
