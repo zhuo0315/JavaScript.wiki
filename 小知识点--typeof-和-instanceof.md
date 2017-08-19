@@ -1,10 +1,10 @@
-typeof 和 instanceof 常用来判断一个变量是什么类型，或者是否为空，但是两者还是有所区别的。
+typeof 和 instanceof 常用来判断一个变量是什么类型，或者是否为空，但是两者还是有所**区别**的。
 
 **1.typeof 可以用来获取一个变量或者表达式的类型。**
 
 一般只能返回几个结果：number，boolean，string ，function(函数)，object(NULL，数组，对象)，undefined。
 
-如下面代码所说：
+如下面代码所示：
 
 ```
   console.log( typeof (1) );           //返回“number”       
