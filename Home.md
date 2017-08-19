@@ -1,1 +1,1 @@
-Welcome to the JavaScript wiki!
+Good good study, day day up!
